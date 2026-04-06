@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Blog</title>
+    <link rel="stylesheet" href="css/estilo.css">
+    <link rel="stylesheet" href="css/contato.css">
+    <link rel="stylesheet" href="css/Postar.css">
+</head>
+
+<body>
+    <header>
+        <div class="conteudo-header">
+            <a href="index.html">
+                <img src="imagens/logo.png" alt="LogoMarca">
+            </a>
+            <nav id="nav-topo">
+                <ul>
+                    <li>
+                        <a href="postar.html">Postar</a>
+                    </li>
+                    <li>
+                        <a href="Eventos.html">Eventos</a>
+                    </li>
+                    <li>
+                        <a href="contato.html">Contato</a>
+                    </li>
+                </ul>
+            </nav>
+            <div id="menu-hamburger">
+                <div class="barra-1"></div>
+                <div class="barra-2"></div>
+                <div class="barra-3"></div>
+            </div>
+        </div>
+    </header>
+    
+    <main>
+        <div class="conteudo-main">
+            <h1>𝐄𝐒𝐏𝐎𝐓𝐄𝐒 </h1>
+            <div class="postar-container">
+                <section class="postar">
+                    <h2>Vamos Postar </h2>
+                    <form action="" id="criar-post">
+                        <div class="caixa-imagem">
+                            <input type="file" onchange="mostrarImagem(event)">
+                            <img id="imagem">
+                        </div>
+                        <div class="input-box">
+                            <label for="assunto">Assunto do post</label>
+                            <textarea name="assunto" id="assunto" required></textarea>
+                        </div>
+                        <div class="input-box">
+                            <button type="submit">Enviar</button>
+                        </div>
+                    </form>
+                </section>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <div class="conteudo-footer">
+            <p>Meu blog 2026</p>
+            <p>&copy; Todos os direitos reservados</p>
+        </div>
+    </footer>
+    <script src="scripts/menu-responsivo.js"></script>
+    <script src="scripts/valida-formulario.js"></script>
+    <script src="scripts/postar.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,197 @@
+:root {
+    --tamamanho-container: none;
+}
+
+.conteudo-main h2 {
+    align-items: center;
+    justify-content: center;
+    padding: 3px;
+    padding: 0px 70px 0px 0px;
+}
+
+header .conteudo-header #menu-hamburger {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    cursor: pointer;
+}
+
+.conteudo-header #menu-hamburger .barra-1,
+.conteudo-header #menu-hamburger .barra-2,
+.conteudo-header #menu-hamburger .barra-3 {
+    width: 30px;
+    height: 3px;
+    margin: 3px;
+    background-color: #000;
+}
+
+.jogo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    background: #090909;
+    padding: 5px;
+    border-radius: 12px;
+    width: 91%;
+    margin: 9px;
+}
+
+.jogo img {
+    margin: 5px;
+    border-radius: 10px;
+    background-color: rgb(255, 255, 255);
+    border: #0055ff;
+}
+
+.time-box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.jogos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+.time-box img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.centro {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+.time-box span {
+    margin-top: 5px;
+    font-size: 18px;
+    font-style: oblique;
+    color: #ffffff;
+}
+
+.vs {
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.data {
+    font-size: 15px;
+    margin-top: 5px;
+    color: #ffffff;
+}
+
+@media (max-width: 900px) {
+    header {
+        position: relative;
+    }
+
+    header .conteudo-header {
+        padding: 0 15px;
+    }
+
+    header .conteudo-header #menu-hamburger {
+        display: flex;
+        position: fixed;
+        right: 0;
+        padding: 10px;
+    }
+
+
+
+    #nav-topo {
+        display: block;
+        position: absolute;
+        right: 15px;
+        top: 60px;
+        width: 250px;
+        background-color: #e3e3e3;
+        border-radius: 7px;
+        box-shadow: 0 5px 25px rgba(0, 0, 0, 0.25);
+        transform: translateY(-8px);
+        transition: .25s;
+
+        opacity: 0;
+        z-index: 1000;
+        max-height: 0; 
+        pointer-events: none;
+    }
+
+    #nav-topo.ativo {
+        opacity: 1;
+        max-height: 400px;
+        pointer-events: auto;
+        transform: translateY(0);
+    }
+
+    #nav-topo ul li {
+        display: block;
+        margin: 0;
+        border-bottom: 1px solid rgba(0, 0, 0, 0.25);
+        border-radius: 7px;
+    }
+
+    #nav-topo ul li:hover {
+        background-color: #cfcfcf;
+    }
+
+    #nav-topo ul li a {
+        display: block;
+        padding: 12px 15px;
+    }
+
+    body main {
+        padding: 10px;
+    }
+
+    main .conteudo-main  {
+        width: 100%;
+        margin: 10px;
+        border-radius: 5px;
+    }
+
+    main .conteudo-main h1 {
+        font-size: 18pt;
+        padding: 10px;
+        margin-top: 10px;
+    }
+
+    main .conteudo-main .posts-container {
+        flex-direction: column-reverse;
+    }
+
+
+    .conteudo-main .posts-container .jogo {
+        width: 100%;
+    }
+
+
+    .posts-container .jogo .jogos {
+        padding: 10px;
+        margin: 10px;
+        border-radius: 5px;
+    }
+
+    .posts-container .jogo .jogos img {
+        border-radius: 5px;
+    }
+
+    footer .conteudo-footer {
+        flex-direction: column;
+        gap: 0;
+        bottom: 0;
+    }
+
+    .conteudo-footer p {
+        font-size: 12pt;
+        padding: 2px;
+    }
+}
